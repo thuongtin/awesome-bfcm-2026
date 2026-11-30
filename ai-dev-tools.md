@@ -1,6 +1,6 @@
 # AI & Dev Tools: Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **588 deals** in this category, grouped below by what each product is for · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **589 deals** in this category, grouped below by what each product is for · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Group | Deals |
 | --- | ---: |
@@ -12,7 +12,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **588 deals
 | [AI Chatbots & Agents](ai-chatbots-agents.md) | 28 |
 | [AI Data, Research & Analytics](ai-data-research.md) | 5 |
 | [AI Coding, Models & APIs](ai-coding-models.md) | 96 |
-| [AI Security & Testing](ai-security-testing.md) | 7 |
+| [AI Security & Testing](ai-security-testing.md) | 8 |
 | [Developer Tools](dev-tools.md) | 61 |
 | [Other AI & Dev Tools](ai-other.md) | 149 |
 
