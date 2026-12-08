@@ -53,5 +53,6 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software
 | [Tuta, 12 months free on Revolutionary or Legend plans, Black Friday 2026](https://tuta.com/black-friday) | Additional 12 months free on Revolutionary or Legend plans (2 years for the price of 1) | — | 2026-11-30 | [GitHub](https://github.com/ps-lo/InfoSec-and-Tech-Black-Friday) | Encrypted email and calendar, Germany-based; new customers only |
 | [Unspam, 35% off, Black Friday 2026](https://unspam.email/) | 35% off | — | 2026-12-01 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Codes BLACKFRIDAY35. Email spam checker and deliverability tests. |
 | [Web Performance Report, 50% off, Black Friday 2026](https://webperformancereport.com/plans/) | 50% off | — | 2026-11-30 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Codes BLACK50. Website performance and health reports by email. |
+| [Sendtern](https://sendtern.com/pricing?promo=GITHUB30&utm_source=awesome_bfcm_2026&utm_medium=deals) | **30% OFF** first month or first year with code `GITHUB30` | Transactional email API & 1-line Resend drop-in from $3/mo |
 
 [← Back to Software & SaaS](software-saas.md) · [Back to the full list](README.md)
