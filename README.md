@@ -2,13 +2,13 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen)](https://github.com/thuongtin/awesome-bfcm-2026)
-[![Deals](https://img.shields.io/badge/deals-3455-blue)](https://github.com/thuongtin/awesome-bfcm-2026)
+[![Deals](https://img.shields.io/badge/deals-3456-blue)](https://github.com/thuongtin/awesome-bfcm-2026)
 [![Last updated](https://img.shields.io/badge/last%20updated-2026--12--01-orange)](https://github.com/thuongtin/awesome-bfcm-2026/commits/main)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](LICENSE)
 
 > A curated, categorized list of **Black Friday 2026** and **Cyber Monday 2026** (BFCM 2026) deals: AI & developer tools, software & SaaS, hosting & cloud, electronics, hardware & gadgets, courses, games, and more.
 
-**3455 deals** currently listed · Last updated: **2026-12-01** (Asia/Saigon, UTC+7)
+**3456 deals** currently listed · Last updated: **2026-12-01** (Asia/Saigon, UTC+7)
 
 Community-sourced from **Reddit, GitHub, Facebook, and X** → Notion → published here as tables for fast scanning.
 
@@ -19,21 +19,21 @@ The list is split by category, and inside each category by what the product is f
 | Category | Deals |
 | --- | ---: |
 | [AI & Dev Tools](ai-dev-tools.md) | 589 |
-| [Software & SaaS](software-saas.md) | 1799 |
+| [Software & SaaS](software-saas.md) | 1800 |
 | [Hosting & Cloud](hosting-cloud.md) | 172 |
 | [Electronics](electronics.md) | 247 |
 | [Hardware/Gadgets](hardware-gadgets.md) | 237 |
 | [Courses & Learning](courses-learning.md) | 226 |
 | [Games](games.md) | 121 |
 | [Other](other.md) | 64 |
-| **Total** | **3455** |
+| **Total** | **3456** |
 
 ## Contents
 
 - [AI & Dev Tools](ai-dev-tools.md) (589)
   - [AI Image, Video & Design](ai-image-video-design.md) (126) · [AI Audio, Voice & Music](ai-audio-voice-music.md) (42) · [AI Writing & Content](ai-writing-content.md) (29) · [AI Marketing & SEO](ai-marketing-seo.md) (20) · [AI Meetings, Notes & Productivity](ai-meetings-productivity.md) (26) · [AI Chatbots & Agents](ai-chatbots-agents.md) (28) · [AI Data, Research & Analytics](ai-data-research.md) (5) · [AI Coding, Models & APIs](ai-coding-models.md) (96) · [AI Security & Testing](ai-security-testing.md) (7) · [Developer Tools](dev-tools.md) (61) · [Other AI & Dev Tools](ai-other.md) (149)
-- [Software & SaaS](software-saas.md) (1799)
-  - [VPN, Security & Privacy](software-vpn-security.md) (89) · [Finance, Billing & Accounting](software-finance-billing.md) (52) · [Marketing & SEO](software-marketing-seo.md) (119) · [Social Media & Creators](software-social-media.md) (43) · [Streaming, Media & Entertainment](software-streaming-entertainment.md) (30) · [Design, Photo & Video Tools](software-design-creative.md) (249) · [CRM, Sales & Support](software-crm-sales-support.md) (19) · [Ecommerce & Online Business](software-ecommerce-business.md) (18) · [Email & Communication](software-email-communication.md) (49) · [HR, Hiring & Team](software-hr-team.md) (8) · [Productivity & Project Management](software-productivity-project.md) (161) · [Mac & Desktop Apps, Utilities](software-mac-desktop.md) (389) · [Personal, Family & Learning Apps](software-personal.md) (22) · [Other Software & SaaS](software-other.md) (551)
+- [Software & SaaS](software-saas.md) (1800)
+  - [VPN, Security & Privacy](software-vpn-security.md) (89) · [Finance, Billing & Accounting](software-finance-billing.md) (52) · [Marketing & SEO](software-marketing-seo.md) (119) · [Social Media & Creators](software-social-media.md) (43) · [Streaming, Media & Entertainment](software-streaming-entertainment.md) (30) · [Design, Photo & Video Tools](software-design-creative.md) (249) · [CRM, Sales & Support](software-crm-sales-support.md) (19) · [Ecommerce & Online Business](software-ecommerce-business.md) (18) · [Email & Communication](software-email-communication.md) (49) · [HR, Hiring & Team](software-hr-team.md) (8) · [Productivity & Project Management](software-productivity-project.md) (162) · [Mac & Desktop Apps, Utilities](software-mac-desktop.md) (389) · [Personal, Family & Learning Apps](software-personal.md) (22) · [Other Software & SaaS](software-other.md) (551)
 - [Hosting & Cloud](hosting-cloud.md) (172)
   - [VPS & Dedicated Servers](hosting-vps-dedicated.md) (84) · [Domains](hosting-domains.md) (37) · [Cloud Storage, Backup & CDN](hosting-cloud-storage.md) (8) · [Shared & WordPress Hosting](hosting-shared-wordpress.md) (26) · [Other Hosting & Cloud](hosting-other.md) (17)
 - [Electronics](electronics.md) (247)
